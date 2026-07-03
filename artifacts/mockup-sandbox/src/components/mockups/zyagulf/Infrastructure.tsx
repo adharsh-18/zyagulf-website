@@ -50,26 +50,26 @@ export function Infrastructure() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
-          <div className="flex items-center gap-2 cursor-pointer">
+          <a href="/__mockup/preview/zyagulf/Home" className="flex items-center gap-2">
             <span className="text-white font-bold text-2xl tracking-tight">
               Zya<span className="font-light">GULF</span>
             </span>
             <div className="w-2 h-2 rounded-full bg-[#ff5a00] animate-pulse"></div>
-          </div>
+          </a>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8">
-            <a href="#" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
+            <a href="/__mockup/preview/zyagulf/Staffing" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
               Staffing Solutions
             </a>
-            <a href="#" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
+            <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
               Project Services
             </a>
-            <a href="#" className="text-sm font-medium text-white border-b-2 border-[#ff5a00] pb-1">
+            <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-sm font-medium text-white border-b-2 border-[#ff5a00] pb-1">
               Infrastructure
             </a>
-            <a href="#" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
-              About
+            <a href="/__mockup/preview/zyagulf/Home" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
+              Home
             </a>
           </div>
 
@@ -87,6 +87,19 @@ export function Infrastructure() {
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
+
+        {/* Mobile Menu Drawer */}
+        {mobileMenuOpen && (
+          <div className="md:hidden bg-[#070b14]/95 backdrop-blur-md border-t border-white/10 px-6 py-6 flex flex-col gap-5">
+            <a href="/__mockup/preview/zyagulf/Home" className="text-slate-300 hover:text-white text-lg font-medium transition-colors">Home</a>
+            <a href="/__mockup/preview/zyagulf/Staffing" className="text-slate-300 hover:text-white text-lg font-medium transition-colors">Staffing Solutions</a>
+            <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-slate-300 hover:text-white text-lg font-medium transition-colors">Project Services</a>
+            <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-[#ff5a00] text-lg font-semibold">Infrastructure</a>
+            <button className="bg-[#ff5a00] hover:bg-[#e04f00] text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center justify-center gap-2 mt-2">
+              Partner With Us <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+        )}
       </nav>
 
       {/* Hero Section */}
@@ -355,9 +368,9 @@ export function Infrastructure() {
             <div>
               <h4 className="text-white font-semibold mb-6">Capabilities</h4>
               <ul className="space-y-4">
-                <li><a href="#" className="text-slate-400 hover:text-[#ff5a00] transition-colors">Staffing Solutions</a></li>
-                <li><a href="#" className="text-slate-400 hover:text-[#ff5a00] transition-colors">Project Services</a></li>
-                <li><a href="#" className="text-[#ff5a00]">Infrastructure</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Staffing" className="text-slate-400 hover:text-[#ff5a00] transition-colors">Staffing Solutions</a></li>
+                <li><a href="/__mockup/preview/zyagulf/ProjectServices" className="text-slate-400 hover:text-[#ff5a00] transition-colors">Project Services</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Infrastructure" className="text-[#ff5a00]">Infrastructure</a></li>
               </ul>
             </div>
 

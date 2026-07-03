@@ -63,19 +63,19 @@ export function Staffing() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex items-center justify-between">
             {/* Logo */}
-            <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+            <a href="/__mockup/preview/zyagulf/Home" className="flex-shrink-0 flex items-center gap-2">
               <div className="w-8 h-8 bg-gradient-to-br from-zyagulf-amber to-orange-600 rounded-sm flex items-center justify-center">
                 <span className="text-white font-bold text-xl">Z</span>
               </div>
               <span className="text-white font-bold text-2xl tracking-tight">Zya<span className="font-light">GULF</span></span>
-            </div>
+            </a>
 
             {/* Desktop Menu */}
             <div className="hidden md:flex items-center space-x-8">
-              <a href="#" className="text-white hover:text-zyagulf-amber transition-colors text-sm font-medium">Home</a>
-              <a href="#" className="text-zyagulf-amber text-sm font-medium border-b-2 border-zyagulf-amber pb-1">Staffing Solutions</a>
-              <a href="#" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">Project Services</a>
-              <a href="#" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">Managed Services</a>
+              <a href="/__mockup/preview/zyagulf/Home" className="text-white hover:text-zyagulf-amber transition-colors text-sm font-medium">Home</a>
+              <a href="/__mockup/preview/zyagulf/Staffing" className="text-zyagulf-amber text-sm font-medium border-b-2 border-zyagulf-amber pb-1">Staffing Solutions</a>
+              <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">Project Services</a>
+              <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">Managed Services</a>
               <a href="#" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">About</a>
               <button className="bg-white/10 hover:bg-zyagulf-amber hover:text-white text-white px-5 py-2.5 rounded-sm transition-all duration-300 text-sm font-medium border border-white/20 hover:border-transparent">
                 Contact Us
@@ -98,10 +98,10 @@ export function Staffing() {
         {mobileMenuOpen && (
           <div className="md:hidden absolute top-full left-0 w-full bg-zyagulf-dark border-t border-slate-800 shadow-xl">
             <div className="px-6 py-4 space-y-4 flex flex-col">
-              <a href="#" className="text-slate-300 hover:text-white py-2 text-lg">Home</a>
-              <a href="#" className="text-zyagulf-amber py-2 text-lg font-medium">Staffing Solutions</a>
-              <a href="#" className="text-slate-300 hover:text-white py-2 text-lg">Project Services</a>
-              <a href="#" className="text-slate-300 hover:text-white py-2 text-lg">Managed Services</a>
+              <a href="/__mockup/preview/zyagulf/Home" className="text-slate-300 hover:text-white py-2 text-lg">Home</a>
+              <a href="/__mockup/preview/zyagulf/Staffing" className="text-zyagulf-amber py-2 text-lg font-medium">Staffing Solutions</a>
+              <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-slate-300 hover:text-white py-2 text-lg">Project Services</a>
+              <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-slate-300 hover:text-white py-2 text-lg">Managed Services</a>
               <a href="#" className="text-slate-300 hover:text-white py-2 text-lg">About</a>
               <button className="bg-zyagulf-amber text-white px-5 py-3 rounded-sm font-medium w-full mt-4">
                 Contact Us
@@ -321,9 +321,9 @@ export function Staffing() {
             <div>
               <h4 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Capabilities</h4>
               <ul className="space-y-4">
-                <li><a href="#" className="text-zyagulf-amber text-sm font-medium flex items-center gap-2"><ChevronRight size={14}/> Staffing Solutions</a></li>
-                <li><a href="#" className="text-slate-400 hover:text-white transition-colors text-sm flex items-center gap-2"><ChevronRight size={14}/> Project Services</a></li>
-                <li><a href="#" className="text-slate-400 hover:text-white transition-colors text-sm flex items-center gap-2"><ChevronRight size={14}/> Managed Services</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Staffing" className="text-zyagulf-amber text-sm font-medium flex items-center gap-2"><ChevronRight size={14}/> Staffing Solutions</a></li>
+                <li><a href="/__mockup/preview/zyagulf/ProjectServices" className="text-slate-400 hover:text-white transition-colors text-sm flex items-center gap-2"><ChevronRight size={14}/> Project Services</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Infrastructure" className="text-slate-400 hover:text-white transition-colors text-sm flex items-center gap-2"><ChevronRight size={14}/> Managed Services</a></li>
                 <li><a href="#" className="text-slate-400 hover:text-white transition-colors text-sm flex items-center gap-2"><ChevronRight size={14}/> Executive Search</a></li>
               </ul>
             </div>

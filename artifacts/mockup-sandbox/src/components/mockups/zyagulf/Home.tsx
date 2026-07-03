@@ -76,7 +76,7 @@ export function Home() {
         }`}
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
-          <a href="/" className="flex items-center gap-2 group">
+          <a href="/__mockup/preview/zyagulf/Home" className="flex items-center gap-2 group">
             <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-amber-500 via-emerald-500 to-orange-500 p-0.5 group-hover:shadow-[0_0_20px_rgba(245,158,11,0.3)] transition-all">
               <div className="w-full h-full bg-[#0a0f1e] rounded-[7px] flex items-center justify-center">
                 <span className="text-white font-bold text-xl tracking-tighter">ZG</span>
@@ -87,10 +87,10 @@ export function Home() {
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-8">
-            <a href="/" className="text-white/80 hover:text-white text-sm font-medium transition-colors">Home</a>
-            <a href="/staffing" className="text-white/80 hover:text-amber-500 text-sm font-medium transition-colors">Staffing</a>
-            <a href="/projects" className="text-white/80 hover:text-emerald-500 text-sm font-medium transition-colors">Projects</a>
-            <a href="/managed-services" className="text-white/80 hover:text-orange-500 text-sm font-medium transition-colors">Managed Services</a>
+            <a href="/__mockup/preview/zyagulf/Home" className="text-white/80 hover:text-white text-sm font-medium transition-colors">Home</a>
+            <a href="/__mockup/preview/zyagulf/Staffing" className="text-white/80 hover:text-amber-500 text-sm font-medium transition-colors">Staffing</a>
+            <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-white/80 hover:text-emerald-500 text-sm font-medium transition-colors">Projects</a>
+            <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-white/80 hover:text-orange-500 text-sm font-medium transition-colors">Managed Services</a>
           </nav>
 
           <div className="hidden md:block">
@@ -112,10 +112,10 @@ export function Home() {
       {/* Mobile Menu */}
       {mobileMenuOpen && (
         <div className="fixed inset-0 z-40 bg-[#0a0f1e] pt-24 px-6 flex flex-col gap-6 md:hidden">
-          <a href="/" className="text-white text-xl font-medium border-b border-white/10 pb-4">Home</a>
-          <a href="/staffing" className="text-amber-500 text-xl font-medium border-b border-white/10 pb-4">Staffing</a>
-          <a href="/projects" className="text-emerald-500 text-xl font-medium border-b border-white/10 pb-4">Projects</a>
-          <a href="/managed-services" className="text-orange-500 text-xl font-medium border-b border-white/10 pb-4">Managed Services</a>
+          <a href="/__mockup/preview/zyagulf/Home" className="text-white text-xl font-medium border-b border-white/10 pb-4">Home</a>
+          <a href="/__mockup/preview/zyagulf/Staffing" className="text-amber-500 text-xl font-medium border-b border-white/10 pb-4">Staffing</a>
+          <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-emerald-500 text-xl font-medium border-b border-white/10 pb-4">Projects</a>
+          <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-orange-500 text-xl font-medium border-b border-white/10 pb-4">Managed Services</a>
           <Button className="w-full bg-white text-[#0a0f1e] hover:bg-slate-200 rounded-full py-6 mt-4 font-semibold">
             Contact Us
           </Button>
@@ -356,7 +356,7 @@ export function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-16">
             {/* Brand Col */}
             <div className="lg:col-span-1">
-              <a href="/" className="flex items-center gap-2 mb-6">
+              <a href="/__mockup/preview/zyagulf/Home" className="flex items-center gap-2 mb-6">
                 <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-500 via-emerald-500 to-orange-500 p-0.5">
                   <div className="w-full h-full bg-[#050811] rounded-[6px] flex items-center justify-center">
                     <span className="text-white font-bold text-sm tracking-tighter">ZG</span>
@@ -381,9 +381,9 @@ export function Home() {
             <div>
               <h4 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Capabilities</h4>
               <ul className="space-y-4 text-sm text-slate-400">
-                <li><a href="/staffing" className="hover:text-amber-500 transition-colors">Staffing Solutions</a></li>
-                <li><a href="/projects" className="hover:text-emerald-500 transition-colors">Project Services</a></li>
-                <li><a href="/managed-services" className="hover:text-orange-500 transition-colors">Managed Services</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Staffing" className="hover:text-amber-500 transition-colors">Staffing Solutions</a></li>
+                <li><a href="/__mockup/preview/zyagulf/ProjectServices" className="hover:text-emerald-500 transition-colors">Project Services</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Infrastructure" className="hover:text-orange-500 transition-colors">Managed Services</a></li>
                 <li><a href="#" className="hover:text-white transition-colors">Cybersecurity</a></li>
                 <li><a href="#" className="hover:text-white transition-colors">Cloud Architecture</a></li>
               </ul>

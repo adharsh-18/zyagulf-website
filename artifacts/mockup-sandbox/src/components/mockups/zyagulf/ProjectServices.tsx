@@ -1,32 +1,47 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import './_group.css';
 import { Button } from '../../ui/button';
-import { ArrowRight, ChevronRight, CheckCircle2, Search, Layout, Code2, Rocket, LineChart, Shield, Cloud, Cpu, Database, Blocks } from 'lucide-react';
+import { ArrowRight, ChevronRight, CheckCircle2, Search, Layout, Code2, Rocket, LineChart, Shield, Cloud, Cpu, Database, Blocks, Menu, X } from 'lucide-react';
 
 export function ProjectServices() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   return (
     <div className="font-jakarta min-h-screen bg-[#0a0f1e] text-white">
       {/* Sticky Navigation */}
       <nav className="sticky top-0 z-50 w-full bg-[#0a0f1e]/90 backdrop-blur-md border-b border-white/10">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="flex items-center gap-2">
+          <a href="/__mockup/preview/zyagulf/Home" className="flex items-center gap-2">
             <div className="w-8 h-8 rounded bg-gradient-to-br from-[#39FF14] to-emerald-600 flex items-center justify-center">
               <span className="font-bold text-[#0a0f1e] text-xl leading-none">Z</span>
             </div>
             <span className="font-bold text-xl tracking-tight">ZyaGULF</span>
-          </div>
+          </a>
           <div className="hidden md:flex items-center gap-8">
-            <a href="#" className="text-sm font-medium text-white/70 hover:text-white transition-colors">Staffing Solutions</a>
-            <a href="#" className="text-sm font-medium text-[#39FF14] hover:text-[#39FF14]/80 transition-colors">Project Services</a>
-            <a href="#" className="text-sm font-medium text-white/70 hover:text-white transition-colors">Managed Services</a>
-            <a href="#" className="text-sm font-medium text-white/70 hover:text-white transition-colors">About Us</a>
+            <a href="/__mockup/preview/zyagulf/Staffing" className="text-sm font-medium text-white/70 hover:text-white transition-colors">Staffing Solutions</a>
+            <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-sm font-medium text-[#39FF14] hover:text-[#39FF14]/80 transition-colors border-b border-[#39FF14] pb-0.5">Project Services</a>
+            <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-sm font-medium text-white/70 hover:text-white transition-colors">Managed Services</a>
+            <a href="/__mockup/preview/zyagulf/Home" className="text-sm font-medium text-white/70 hover:text-white transition-colors">Home</a>
           </div>
           <div className="flex items-center gap-4">
-            <Button className="bg-[#39FF14] text-[#0a0f1e] hover:bg-[#39FF14]/90 font-semibold rounded-full px-6">
+            <Button className="hidden md:flex bg-[#39FF14] text-[#0a0f1e] hover:bg-[#39FF14]/90 font-semibold rounded-full px-6">
               Contact Us
             </Button>
+            <button className="md:hidden text-white p-2" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
           </div>
         </div>
+        {/* Mobile Menu */}
+        {mobileMenuOpen && (
+          <div className="md:hidden bg-[#0a0f1e] border-t border-white/10 px-6 py-6 flex flex-col gap-5">
+            <a href="/__mockup/preview/zyagulf/Home" className="text-white/80 text-lg font-medium">Home</a>
+            <a href="/__mockup/preview/zyagulf/Staffing" className="text-white/80 text-lg font-medium">Staffing Solutions</a>
+            <a href="/__mockup/preview/zyagulf/ProjectServices" className="text-[#39FF14] text-lg font-semibold">Project Services</a>
+            <a href="/__mockup/preview/zyagulf/Infrastructure" className="text-white/80 text-lg font-medium">Managed Services</a>
+            <Button className="bg-[#39FF14] text-[#0a0f1e] hover:bg-[#39FF14]/90 font-semibold rounded-full w-full mt-2">Contact Us</Button>
+          </div>
+        )}
       </nav>
 
       {/* Hero Section */}
@@ -181,9 +196,9 @@ export function ProjectServices() {
             <div>
               <h4 className="text-white font-semibold mb-6">Capabilities</h4>
               <ul className="space-y-3 text-sm">
-                <li><a href="#" className="hover:text-[#39FF14] transition-colors">Staffing Solutions</a></li>
-                <li><a href="#" className="hover:text-[#39FF14] transition-colors">Project Services</a></li>
-                <li><a href="#" className="hover:text-[#39FF14] transition-colors">Managed Services</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Staffing" className="hover:text-[#39FF14] transition-colors">Staffing Solutions</a></li>
+                <li><a href="/__mockup/preview/zyagulf/ProjectServices" className="hover:text-[#39FF14] transition-colors">Project Services</a></li>
+                <li><a href="/__mockup/preview/zyagulf/Infrastructure" className="hover:text-[#39FF14] transition-colors">Managed Services</a></li>
               </ul>
             </div>
 
