@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+.font-pj {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+.bg-zyagulf-dark {
+  background-color: #0a0f1e;
+}
+
+.text-zyagulf-amber {
+  color: #f59e0b;
+}
+
+.border-zyagulf-amber {
+  border-color: #f59e0b;
+}
+
+.bg-zyagulf-amber {
+  background-color: #f59e0b;
+}
+
+/* Pause animation on hover for the orbit */
+.group:hover .animate-spin-slow {
+  animation-play-state: paused;
+}

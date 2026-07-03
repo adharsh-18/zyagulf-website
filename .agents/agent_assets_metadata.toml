@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "OxKVMWok-h0IvOg3EAzN5"
+uri = "file://artifacts/mockup-sandbox/public/images/zyagulf-project-hero.png"
+type = "image"
+title = "dark abstract tech background"
+
+[[generated]]
+id = "L3nBKtDC_oqB8M4ilaF6s"
+uri = "file://artifacts/mockup-sandbox/public/images/zyagulf-staffing-hero.png"
+type = "image"
+title = "Dark corporate tech staffing background"
+
+[[generated]]
+id = "9Mn0UEsbnLgOGbOFzMhO3"
+uri = "file://artifacts/mockup-sandbox/public/images/zyagulf-infra-hero.png"
+type = "image"
+title = "Abstract dark corporate tech infrastructure"
+
+[[generated]]
+id = "_jHkgmQGrhdoJmDeCODVJ"
+uri = "file://artifacts/mockup-sandbox/public/images/zyagulf-hero-bg.png"
+type = "image"
+title = "Dark abstract tech background"
